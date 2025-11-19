@@ -1,0 +1,18 @@
+export const COMMON_DESTINATIONS = [
+  { code: 'CDG', airline: 'AF', name: 'Paris Charles de Gaulle' },
+  { code: 'BRU', airline: 'SN', name: 'Brussels Airport' },
+  { code: 'IST', airline: 'TK', name: 'Istanbul Airport' },
+  { code: 'LHR', airline: 'BA', name: 'London Heathrow' },
+  { code: 'FRA', airline: 'LH', name: 'Frankfurt Airport' },
+  { code: 'DXB', airline: 'EK', name: 'Dubai International' },
+  { code: 'ADD', airline: 'ET', name: 'Addis Ababa Bole' },
+  { code: 'CAI', airline: 'MS', name: 'Cairo International' },
+  { code: 'JNB', airline: 'SA', name: 'Johannesburg O.R. Tambo' },
+  { code: 'LOS', airline: 'EK', name: 'Lagos Murtala Muhammed' },
+  { code: 'ACC', airline: 'KQ', name: 'Accra Kotoka' },
+  { code: 'ABJ', airline: 'AF', name: 'Abidjan Félix Houphouët-Boigny' },
+  { code: 'CMN', airline: 'AT', name: 'Casablanca Mohammed V' },
+  { code: 'MAD', airline: 'IB', name: 'Madrid Barajas' },
+  { code: 'FCO', airline: 'AZ', name: 'Rome Fiumicino' },
+  { code: 'DOH', airline: 'QR', name: 'Doha Hamad International' },
+]

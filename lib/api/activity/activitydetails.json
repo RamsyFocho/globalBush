@@ -1,0 +1,274 @@
+{
+  "sessionId": "YjBlOGI0MzdiNjdlZjhmNjNlZWE4YTMwZmMwYTgzMmM=",
+  "activity": {
+    "code": "E-U02-A0ABNO0084",
+    "type": "TICKET",
+    "name": "London by Night Taxi - Private Tour",
+    "operationDays": [
+      { "code": "MON", "name": "Monday" },
+      { "code": "TUE", "name": "Tuesday" },
+      { "code": "WED", "name": "Wednesday" },
+      { "code": "THU", "name": "Thursday" },
+      { "code": "FRI", "name": "Friday" },
+      { "code": "SAT", "name": "Saturday" },
+      { "code": "SUN", "name": "Sunday" }
+    ],
+    "options": [
+      {
+        "code": "1750332063#TOUR",
+        "name": "Tour",
+        "duration": "1.0 DAY",
+        "questions": [
+          {
+            "code": "HOTEL",
+            "text": "Please provide the name of your hotel",
+            "required": true
+          }
+        ],
+        "comments": [
+          {
+            "type": "CONTRACT_REMARKS",
+            "text": "Meeting point: Pick up is included in the service form centrally located meeting points only (Zone 1-2). In case your accommodation falls outside this pick up zone, please, contact the supplier to arrange a alternative central meeting point or request transportation at an extra cost to be paid directly by emailing info@visitlondontaxitours.com // Meeting point instructions: Please ensure you arrive at the meeting point at least 15 minutes prior to the tour start time. // Start/Opening time: Depnding on option selected // End point: Same as meeting point // Duration: 3 hours  // Inclusions: Transport, Guide // Supplier name: Visit London // Supplier emergency phone: +44 7956522358 (Monday - Saturday 09:00-19:00) // Voucher type: Printed Voucher. Print and bring the voucher to enjoy the activity. // Voucher validity: Service date  // \n\n"
+          }
+        ],
+        "providerInformation": { "name": "VISIT LONDONTAXI TOURS LTD" },
+        "rates": [
+          {
+            "rateCode": "STANDARD",
+            "rateClass": "NOR",
+            "rateName": "",
+            "rateKey": "uv46m3n9u7abe4hq259aubsvrr1334",
+            "rateSessions": [{ "code": "22:00", "name": "22:00" }],
+            "minimumDuration": "1.0 DAY",
+            "maximumDuration": "1.0 DAY",
+            "operationDates": [
+              {
+                "from": "2025-10-09",
+                "to": "2025-10-09",
+                "cancellationPolicies": [
+                  {
+                    "dateFrom": "2025-10-07T23:59:00.000Z",
+                    "amount": "260297.17",
+                    "currency": "XAF"
+                  }
+                ]
+              }
+            ],
+            "totalFares": { "amount": "260297.17", "currency": "XAF" },
+            "fareBreakdown": [
+              {
+                "paxType": "ADULT",
+                "ageFrom": "0",
+                "ageTo": "999",
+                "amount": "260297.17",
+                "currency": "XAF"
+              }
+            ]
+          },
+          {
+            "rateCode": "STANDARD",
+            "rateClass": "NOR",
+            "rateName": "",
+            "rateKey": "d1mvv9i50ifhkli9aatpmfoc3k1334",
+            "rateSessions": [{ "code": "21:00", "name": "21:00" }],
+            "minimumDuration": "1.0 DAY",
+            "maximumDuration": "1.0 DAY",
+            "operationDates": [
+              {
+                "from": "2025-10-09",
+                "to": "2025-10-09",
+                "cancellationPolicies": [
+                  {
+                    "dateFrom": "2025-10-07T23:59:00.000Z",
+                    "amount": "260297.17",
+                    "currency": "XAF"
+                  }
+                ]
+              }
+            ],
+            "totalFares": { "amount": "260297.17", "currency": "XAF" },
+            "fareBreakdown": [
+              {
+                "paxType": "ADULT",
+                "ageFrom": "0",
+                "ageTo": "999",
+                "amount": "260297.17",
+                "currency": "XAF"
+              }
+            ]
+          },
+          {
+            "rateCode": "STANDARD",
+            "rateClass": "NOR",
+            "rateName": "",
+            "rateKey": "b5751h01dkuhdjqk58n4kdlchd1334",
+            "rateSessions": [{ "code": "20:00", "name": "20:00" }],
+            "minimumDuration": "1.0 DAY",
+            "maximumDuration": "1.0 DAY",
+            "operationDates": [
+              {
+                "from": "2025-10-09",
+                "to": "2025-10-09",
+                "cancellationPolicies": [
+                  {
+                    "dateFrom": "2025-10-07T23:59:00.000Z",
+                    "amount": "260297.17",
+                    "currency": "XAF"
+                  }
+                ]
+              }
+            ],
+            "totalFares": { "amount": "260297.17", "currency": "XAF" },
+            "fareBreakdown": [
+              {
+                "paxType": "ADULT",
+                "ageFrom": "0",
+                "ageTo": "999",
+                "amount": "260297.17",
+                "currency": "XAF"
+              }
+            ]
+          },
+          {
+            "rateCode": "STANDARD",
+            "rateClass": "NOR",
+            "rateName": "",
+            "rateKey": "7ae9vinlla7t1nft62itovf7rq1334",
+            "rateSessions": [{ "code": "19:00", "name": "19:00" }],
+            "minimumDuration": "1.0 DAY",
+            "maximumDuration": "1.0 DAY",
+            "operationDates": [
+              {
+                "from": "2025-10-09",
+                "to": "2025-10-09",
+                "cancellationPolicies": [
+                  {
+                    "dateFrom": "2025-10-07T23:59:00.000Z",
+                    "amount": "260297.17",
+                    "currency": "XAF"
+                  }
+                ]
+              }
+            ],
+            "totalFares": { "amount": "260297.17", "currency": "XAF" },
+            "fareBreakdown": [
+              {
+                "paxType": "ADULT",
+                "ageFrom": "0",
+                "ageTo": "999",
+                "amount": "260297.17",
+                "currency": "XAF"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "content": {
+      "categories": ["City tours"],
+      "fearures": [
+        { "type": "TRANSPORT", "included": ["Transport."], "excluded": [] }
+      ],
+      "guidingOption": { "type": "TOURGUIDE", "included": true },
+      "media": {
+        "images": [
+          "https://media.activitiesbank.com/54938/ENG/LPP/20181017_195451.jpg",
+          "https://media.activitiesbank.com/54938/ENG/LPP/20190105_161902.jpg",
+          "https://media.activitiesbank.com/54938/ENG/LPP/20191223_172439.jpg",
+          "https://media.activitiesbank.com/54938/ENG/LPP/IMG-20200105-WA0005.jpg"
+        ],
+        "documents": []
+      },
+      "location": {
+        "startingPoints": [
+          {
+            "type": "HOTEL_PICKUP",
+            "meetingPoint": {
+              "type": "ADDRESS",
+              "address": "",
+              "city": "",
+              "countryCode": "UK",
+              "countryName": "United Kingdom",
+              "zip": "",
+              "geolocation": { "latitude": "", "longitude": "" },
+              "description": "London by Night Taxi - Private Tour"
+            }
+          }
+        ],
+        "endPoints": [
+          { "type": "Same", "description": "Same as Starting Point" }
+        ]
+      },
+      "routes": [
+        {
+          "description": "Point of Interest",
+          "duration": "3.0 HOURS",
+          "points": [
+            {
+              "order": 1,
+              "type": "POI",
+              "pointOfInterest": {
+                "type": "LANDMARK",
+                "address": "Tower Bridge",
+                "city": "London",
+                "countryCode": "UK",
+                "countryName": "",
+                "zip": "SE1 2UP",
+                "geolocation": {
+                  "latitude": 51.5041673,
+                  "longitude": -0.07627130000003035
+                },
+                "description": "Tower Bridge"
+              }
+            },
+            {
+              "order": 2,
+              "type": "POI",
+              "pointOfInterest": {
+                "type": "LANDMARK",
+                "address": "London Eye",
+                "city": "London",
+                "countryCode": "UK",
+                "countryName": "",
+                "zip": "SE1 7PB",
+                "geolocation": {
+                  "latitude": 51.503324,
+                  "longitude": -0.1195430000000215
+                },
+                "description": "London Eye"
+              }
+            },
+            {
+              "order": 3,
+              "type": "POI",
+              "pointOfInterest": {
+                "type": "LANDMARK",
+                "address": "Brewer St,66-70",
+                "city": "London",
+                "countryCode": "UK",
+                "countryName": "",
+                "zip": "W1F 9UP",
+                "geolocation": {
+                  "latitude": 51.511106,
+                  "longitude": -0.13654599999995298
+                },
+                "description": "London’s iconic Soho district"
+              }
+            }
+          ]
+        }
+      ],
+      "description": "A wonderful taxi tour of all London’s major landmarks and bridges that are illuminated at night for your pleasure.  <br />\n<br />\nLondon at night is simply stunning and not to be missed. We will escort you around the remarkable sights of one of the greatest cities in the world. Your private night tour of London gives you the opportunity to soak up the magical, night-time atmosphere and create long-lasting memories.<br />\n<br />\n Your taxi tour guide will give you a live historical commentary in English.  You can stop and enjoy the many beautiful views across the River Thames, the London Eye, The OXO tower, Tower Bridge.  Feel the buzz of Theatre land, China Town, Piccadilly Circus and Soho.  There will be plenty of opportunities for photos to take home with you.   Loved by romantics, a favourite for people after theatre, and those who love night photography.  ",
+      "summary": "",
+      "highligths": [],
+      "importantInfo": [
+        "Please make sure you answer all the mandatory questions during the booking process and ensure that you have provided your correct email address. </br>"
+      ]
+    },
+    "country": {
+      "code": "UK",
+      "name": "United Kingdom",
+      "destinations": [{ "code": "LON", "name": "London" }]
+    }
+  }
+}

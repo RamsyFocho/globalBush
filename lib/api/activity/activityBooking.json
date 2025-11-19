@@ -1,0 +1,55 @@
+{
+    "session_id": "YzYwYzQ2ZDg0M2E4NzQ1NTI1NGM5Zjk0ZjdkZDZmOWI=",
+    "client_reference ": "",
+    "lead_passanger": {
+        "title": "Mr",
+        "first_name": "Paul",
+        "last_name": "Richard",
+        "email_id": "paul.r@test.com",
+        "phone": "+91 9847012345",
+        "address": "NO 32",
+        "zip_code": "560012",
+        "country_code": "IN"
+    },
+    "activities": [
+        {
+            "option_code": "123356315#TOUR",
+            "rate_key": "o1emplo275tfftcaa71fhuegvf",
+            "from": "2023-09-22",
+            "to": "2023-09-22",
+            "paxes": {
+                "adult": {
+                    "first_name": [
+                        "John",
+                        "Paul"
+                    ],
+                    "last_name": [
+                        "Honai",
+                        "Richard"
+                    ],
+                    "dob": [
+                        "1995-10-01",
+                        "1998-12-01"
+                    ]
+                },
+                "child": {
+                    "first_name": [
+                        "Joe"
+                    ],
+                    "last_name": [
+                        "Doe"
+                    ],
+                    "dob": [
+                        "2022-10-01"
+                    ]
+                }
+            },
+            "answers": [
+                {
+                    "question_code": "EMAIL",
+                    "answer": "paul.r@test.com"
+                }
+            ]
+        }
+    ]
+}

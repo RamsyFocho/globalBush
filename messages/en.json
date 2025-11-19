@@ -1,0 +1,84 @@
+{
+  "home": {
+    "flight-section": {
+      "header": "Discover World's Most Amazing Destinations",
+      "not-found": "No destinations found.",
+      "not-found-message": "Try adjusting your search criteria or check back later.",
+      "subheader": "Explore our curated collection of top travel destinations with\n          exclusive flight deals and special offers"
+    },
+    "hero": {
+      "headers": {
+        "car-rental": {
+          "subtitle": "Discover the best car rentals services worldwide",
+          "title": "Best rates on car rentals worldwide"
+        },
+        "flight": {
+          "subtitle": "Search thousands of flights at the best prices",
+          "title": "Find and Book Amazing Flight Deals"
+        },
+        "holiday": {
+          "subtitle": "All-inclusive packages and unforgettable experiences",
+          "title": "All-inclusive packages and unforgettable experiences"
+        },
+        "hotel": {
+          "subtitle": "Book hotels, resorts, and vacation rentals worldwide",
+          "title": "Book hotels, resorts, and vacation rentals worldwide"
+        },
+        "insurance": {
+          "subtitle": "Comprehensive travel insurance coverage",
+          "title": "Comprehensive travel insurance coverage"
+        },
+        "transfer": {
+          "subtitle": "Reliable transportation to and from airports",
+          "title": "Reliable transportation to and from airports"
+        }
+      }
+    },
+    "nav": {
+      "car-rentals": "Car Rentals",
+      "flights": "Flights",
+      "hotels": "Hotels",
+      "insurance": "Insurance",
+      "packages": "Packages",
+      "sub-items": {
+        "activities": "Activities",
+        "holiday-packages": "Holiday Packages",
+        "marriage-proposals": "Marriage Proposals",
+        "wedding": "Wedding"
+      },
+      "transfers": "Transfers",
+      "visas": "Visas"
+    },
+    "tab": {
+      "holidays": "Holidays"
+    },
+    "travelExplorer": {
+      "destinationSidebar": {
+        "destination1": {
+          "desc": "Discover Cameroon’s vibrant culture, nature, and history.",
+          "subtitle": "from FCFA750,000",
+          "title": "Heart of Africa - Cameroon"
+        },
+        "destination2": {
+          "desc": "Relax in the serene beauty of the Maldives.",
+          "subtitle": "from FCFA2,500,000",
+          "title": "Island Bliss - Maldives"
+        },
+        "destination3": {
+          "desc": "Shop, dine, and relax in the futuristic city of Dubai.",
+          "subtitle": "from FCFA1,700,000",
+          "title": "Luxury in the Desert - Dubai"
+        }
+      },
+      "estimation": "Estimated lowest prices for flights found within the last 10\n                    days",
+      "header": "Where will you go?",
+      "subheader": "Discover amazing destinations around the world with the best flight  prices"
+    },
+    "trust-indicator": {
+      "check": "Get the cheapest fares",
+      "download": "Instant confirmation",
+      "price": "Best price guarantee",
+      "support": "24/7 Customer support"
+    }
+  }
+}

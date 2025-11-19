@@ -1,0 +1,10 @@
+
+# GET /details
+POST https://travelnext.works/api/activitiesv2-test/details
+Content-Type: application/json
+
+{
+    "session_id": "NDQ3YTIzZTE0NmJhZjI2MTRhMDQ2ZmU5ZTVhNTgzYWQ=",
+    "activity_code": "E-E10-A9MANO0000",
+    "option_code": "1480230006#GENERAL2"
+}

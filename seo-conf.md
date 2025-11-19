@@ -1,0 +1,1 @@
+fetch from the city or destination choosen by the user. then, impl seo based on that search on that page

@@ -1,0 +1,458 @@
+[
+  {
+    "IATA": "JFK",
+    "City": "New York",
+    "Country": "United States",
+    "Category": "Hub/Business/Tourism"
+  },
+  {
+    "IATA": "EWR",
+    "City": "Newark",
+    "Country": "United States",
+    "Category": "Hub"
+  },
+  {
+    "IATA": "LAX",
+    "City": "Los Angeles",
+    "Country": "United States",
+    "Category": "Hub/Tourism"
+  },
+  {
+    "IATA": "SFO",
+    "City": "San Francisco",
+    "Country": "United States",
+    "Category": "Business/Tech"
+  },
+  {
+    "IATA": "ORD",
+    "City": "Chicago O'Hare",
+    "Country": "United States",
+    "Category": "Hub"
+  },
+  {
+    "IATA": "MIA",
+    "City": "Miami",
+    "Country": "United States",
+    "Category": "Hub/Tourism"
+  },
+  {
+    "IATA": "DFW",
+    "City": "Dallas-Fort Worth",
+    "Country": "United States",
+    "Category": "Hub"
+  },
+  {
+    "IATA": "BOS",
+    "City": "Boston",
+    "Country": "United States",
+    "Category": "Business/Universities"
+  },
+  {
+    "IATA": "SEA",
+    "City": "Seattle",
+    "Country": "United States",
+    "Category": "Tech/Hub"
+  },
+  {
+    "IATA": "YYZ",
+    "City": "Toronto Pearson",
+    "Country": "Canada",
+    "Category": "Hub/Business"
+  },
+  {
+    "IATA": "YVR",
+    "City": "Vancouver",
+    "Country": "Canada",
+    "Category": "Tourism"
+  },
+  {
+    "IATA": "MEX",
+    "City": "Mexico City",
+    "Country": "Mexico",
+    "Category": "Hub"
+  },
+  {
+    "IATA": "CUN",
+    "City": "Canc\u00fan",
+    "Country": "Mexico",
+    "Category": "Tourism"
+  },
+  {
+    "IATA": "ATL",
+    "City": "Atlanta Hartsfield",
+    "Country": "United States",
+    "Category": "World's Busiest Hub"
+  },
+  {
+    "IATA": "IAH",
+    "City": "Houston",
+    "Country": "United States",
+    "Category": "Hub/Energy"
+  },
+  {
+    "IATA": "LAS",
+    "City": "Las Vegas",
+    "Country": "United States",
+    "Category": "Tourism"
+  },
+  {
+    "IATA": "LHR",
+    "City": "London Heathrow",
+    "Country": "United Kingdom",
+    "Category": "Hub/Business/Tourism"
+  },
+  {
+    "IATA": "LGW",
+    "City": "London Gatwick",
+    "Country": "United Kingdom",
+    "Category": "Hub"
+  },
+  {
+    "IATA": "CDG",
+    "City": "Paris Charles de Gaulle",
+    "Country": "France",
+    "Category": "Hub/Tourism"
+  },
+  {
+    "IATA": "ORY",
+    "City": "Paris Orly",
+    "Country": "France",
+    "Category": "Tourism"
+  },
+  {
+    "IATA": "AMS",
+    "City": "Amsterdam Schiphol",
+    "Country": "Netherlands",
+    "Category": "Hub"
+  },
+  {
+    "IATA": "FRA",
+    "City": "Frankfurt",
+    "Country": "Germany",
+    "Category": "Hub/Business"
+  },
+  {
+    "IATA": "MUC",
+    "City": "Munich",
+    "Country": "Germany",
+    "Category": "Hub"
+  },
+  {
+    "IATA": "ZRH",
+    "City": "Zurich",
+    "Country": "Switzerland",
+    "Category": "Finance/Business"
+  },
+  {
+    "IATA": "MAD",
+    "City": "Madrid Barajas",
+    "Country": "Spain",
+    "Category": "Hub/Tourism"
+  },
+  {
+    "IATA": "BCN",
+    "City": "Barcelona El Prat",
+    "Country": "Spain",
+    "Category": "Tourism"
+  },
+  {
+    "IATA": "FCO",
+    "City": "Rome Fiumicino",
+    "Country": "Italy",
+    "Category": "Tourism"
+  },
+  {
+    "IATA": "MXP",
+    "City": "Milan Malpensa",
+    "Country": "Italy",
+    "Category": "Business/Fashion"
+  },
+  {
+    "IATA": "ATH",
+    "City": "Athens",
+    "Country": "Greece",
+    "Category": "Tourism"
+  },
+  {
+    "IATA": "JTR",
+    "City": "Santorini",
+    "Country": "Greece",
+    "Category": "Tourism"
+  },
+  {
+    "IATA": "IST",
+    "City": "Istanbul",
+    "Country": "Turkey",
+    "Category": "Hub"
+  },
+  {
+    "IATA": "SAW",
+    "City": "Istanbul Sabiha",
+    "Country": "Turkey",
+    "Category": "Hub"
+  },
+  {
+    "IATA": "VIE",
+    "City": "Vienna",
+    "Country": "Austria",
+    "Category": "Business/Hub"
+  },
+  {
+    "IATA": "CPH",
+    "City": "Copenhagen",
+    "Country": "Denmark",
+    "Category": "Hub"
+  },
+  {
+    "IATA": "ARN",
+    "City": "Stockholm Arlanda",
+    "Country": "Sweden",
+    "Category": "Hub"
+  },
+  {
+    "IATA": "OSL",
+    "City": "Oslo",
+    "Country": "Norway",
+    "Category": "Hub"
+  },
+  {
+    "IATA": "BRU",
+    "City": "Brussels",
+    "Country": "Belgium",
+    "Category": "Business/EU HQ"
+  },
+  {
+    "IATA": "DUB",
+    "City": "Dublin",
+    "Country": "Ireland",
+    "Category": "Tourism/Tech HQs"
+  },
+  {
+    "IATA": "BER",
+    "City": "Berlin Brandenburg",
+    "Country": "Germany",
+    "Category": "Tourism/Business"
+  },
+  {
+    "IATA": "DXB",
+    "City": "Dubai",
+    "Country": "UAE",
+    "Category": "Hub/Tourism"
+  },
+  {
+    "IATA": "AUH",
+    "City": "Abu Dhabi",
+    "Country": "UAE",
+    "Category": "Hub"
+  },
+  {
+    "IATA": "DOH",
+    "City": "Doha",
+    "Country": "Qatar",
+    "Category": "Hub"
+  },
+  {
+    "IATA": "RUH",
+    "City": "Riyadh",
+    "Country": "Saudi Arabia",
+    "Category": "Business"
+  },
+  {
+    "IATA": "JED",
+    "City": "Jeddah",
+    "Country": "Saudi Arabia",
+    "Category": "Pilgrimage"
+  },
+  {
+    "IATA": "AMM",
+    "City": "Amman",
+    "Country": "Jordan",
+    "Category": "Tourism"
+  },
+  {
+    "IATA": "DEL",
+    "City": "Delhi",
+    "Country": "India",
+    "Category": "Hub"
+  },
+  {
+    "IATA": "BOM",
+    "City": "Mumbai",
+    "Country": "India",
+    "Category": "Business/Hub"
+  },
+  {
+    "IATA": "BLR",
+    "City": "Bangalore",
+    "Country": "India",
+    "Category": "Tech/Business"
+  },
+  {
+    "IATA": "MAA",
+    "City": "Chennai",
+    "Country": "India",
+    "Category": "Business"
+  },
+  {
+    "IATA": "HYD",
+    "City": "Hyderabad",
+    "Country": "India",
+    "Category": "Tech/Business"
+  },
+  {
+    "IATA": "COK",
+    "City": "Kochi",
+    "Country": "India",
+    "Category": "Tourism"
+  },
+  {
+    "IATA": "CCU",
+    "City": "Kolkata",
+    "Country": "India",
+    "Category": "Hub"
+  },
+  {
+    "IATA": "SIN",
+    "City": "Singapore Changi",
+    "Country": "Singapore",
+    "Category": "Hub/Tourism"
+  },
+  {
+    "IATA": "BKK",
+    "City": "Bangkok Suvarnabhumi",
+    "Country": "Thailand",
+    "Category": "Tourism/Hub"
+  },
+  {
+    "IATA": "HKT",
+    "City": "Phuket",
+    "Country": "Thailand",
+    "Category": "Tourism"
+  },
+  {
+    "IATA": "DPS",
+    "City": "Bali Denpasar",
+    "Country": "Indonesia",
+    "Category": "Tourism"
+  },
+  {
+    "IATA": "KUL",
+    "City": "Kuala Lumpur",
+    "Country": "Malaysia",
+    "Category": "Hub"
+  },
+  {
+    "IATA": "HKG",
+    "City": "Hong Kong",
+    "Country": "Hong Kong SAR",
+    "Category": "Hub/Finance"
+  },
+  {
+    "IATA": "TPE",
+    "City": "Taipei Taoyuan",
+    "Country": "Taiwan",
+    "Category": "Hub/Business"
+  },
+  {
+    "IATA": "ICN",
+    "City": "Seoul Incheon",
+    "Country": "South Korea",
+    "Category": "Hub/Business"
+  },
+  {
+    "IATA": "NRT",
+    "City": "Tokyo Narita",
+    "Country": "Japan",
+    "Category": "Hub"
+  },
+  {
+    "IATA": "HND",
+    "City": "Tokyo Haneda",
+    "Country": "Japan",
+    "Category": "Hub/Business"
+  },
+  {
+    "IATA": "KIX",
+    "City": "Osaka Kansai",
+    "Country": "Japan",
+    "Category": "Tourism"
+  },
+  {
+    "IATA": "MNL",
+    "City": "Manila Ninoy Aquino",
+    "Country": "Philippines",
+    "Category": "Hub"
+  },
+  {
+    "IATA": "CEB",
+    "City": "Cebu",
+    "Country": "Philippines",
+    "Category": "Tourism"
+  },
+  {
+    "IATA": "SYD",
+    "City": "Sydney",
+    "Country": "Australia",
+    "Category": "Hub/Tourism"
+  },
+  {
+    "IATA": "MEL",
+    "City": "Melbourne",
+    "Country": "Australia",
+    "Category": "Hub/Universities"
+  },
+  {
+    "IATA": "BNE",
+    "City": "Brisbane",
+    "Country": "Australia",
+    "Category": "Tourism"
+  },
+  {
+    "IATA": "AKL",
+    "City": "Auckland",
+    "Country": "New Zealand",
+    "Category": "Tourism/Hub"
+  },
+  {
+    "IATA": "CPT",
+    "City": "Cape Town",
+    "Country": "South Africa",
+    "Category": "Tourism"
+  },
+  {
+    "IATA": "JNB",
+    "City": "Johannesburg",
+    "Country": "South Africa",
+    "Category": "Hub"
+  },
+  {
+    "IATA": "NBO",
+    "City": "Nairobi",
+    "Country": "Kenya",
+    "Category": "Hub/Safari Tourism"
+  },
+  {
+    "IATA": "ADD",
+    "City": "Addis Ababa",
+    "Country": "Ethiopia",
+    "Category": "Hub (Ethiopian Airlines)"
+  },
+  {
+    "IATA": "CMN",
+    "City": "Casablanca",
+    "Country": "Morocco",
+    "Category": "Hub"
+  },
+  {
+    "IATA": "CAI",
+    "City": "Cairo",
+    "Country": "Egypt",
+    "Category": "Tourism/Hub"
+  },
+  {
+    "IATA": "MRU",
+    "City": "Mauritius",
+    "Country": "Tourism",
+    "Category": null
+  }
+]

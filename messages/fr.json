@@ -1,0 +1,84 @@
+{
+  "home": {
+    "flight-section": {
+      "header": "Découvrez les destinations les plus incroyables du monde",
+      "not-found": "Aucune destination trouvée.",
+      "not-found-message": "Essayez d'ajuster vos critères de recherche ou revenez plus tard.",
+      "subheader": "Explorez notre collection soigneusement sélectionnée des meilleures destinations de voyage avec des offres de vol exclusives et des offres spéciales"
+    },
+    "hero": {
+      "headers": {
+        "car-rental": {
+          "subtitle": "Découvrez les meilleurs services de location de voitures dans le monde entier",
+          "title": "Meilleures tarifs sur les locations de voitures dans le monde entier"
+        },
+        "flight": {
+          "subtitle": "Recherchez des milliers de vols aux meilleurs prix",
+          "title": "Trouvez et réservez des offres de vol incroyables"
+        },
+        "holiday": {
+          "subtitle": "Des forfaits tout compris et des expériences inoubliables",
+          "title": "Des forfaits tout compris et des expériences inoubliables"
+        },
+        "hotel": {
+          "subtitle": "Réservez des hôtels, des stations balnéaires et des locations de vacances dans le monde entier",
+          "title": "Réservez des hôtels, des stations balnéaires et des locations de vacances dans le monde entier"
+        },
+        "insurance": {
+          "subtitle": "Couverture d'assurance voyage complète",
+          "title": "Couverture d'assurance voyage complète"
+        },
+        "transfer": {
+          "subtitle": "Transport fiable vers et depuis les aéroports",
+          "title": "Transport fiable vers et depuis les aéroports"
+        }
+      }
+    },
+    "nav": {
+      "car-rentals": "Locations de voiture",
+      "flights": "Vols",
+      "hotels": "Hôtels",
+      "insurance": "Assurance",
+      "packages": "Paquets",
+      "sub-items": {
+        "activities": "Activités",
+        "holiday-packages": "Forfaits de vacances",
+        "marriage-proposals": "Propositions de mariage",
+        "wedding": "Mariage"
+      },
+      "transfers": "Transferts",
+      "visas": "Visas"
+    },
+    "tab": {
+      "holidays": "Vacances"
+    },
+    "travelExplorer": {
+      "destinationSidebar": {
+        "destination1": {
+          "desc": "Découvrez la culture, la nature et l'histoire vibrantes du Cameroun.",
+          "subtitle": "à partir de FCFA750,000",
+          "title": "Cœur de l'Afrique - Cameroun"
+        },
+        "destination2": {
+          "desc": "Détendez-vous dans la beauté sereine des Maldives.",
+          "subtitle": "à partir de FCFA2,500,000",
+          "title": "Île de bonheur - Maldives"
+        },
+        "destination3": {
+          "desc": "Faites du shopping, dînez et détendez-vous dans la ville futuriste de Dubaï.",
+          "subtitle": "à partir de FCFA1,700,000",
+          "title": "Luxe dans le désert - Dubaï"
+        }
+      },
+      "estimation": "Prix les plus bas estimés pour les vols trouvés au cours des 10 derniers jours",
+      "header": "Où irez-vous ?",
+      "subheader": "Découvrez des destinations incroyables à travers le monde avec les meilleurs prix de vol"
+    },
+    "trust-indicator": {
+      "check": "Obtenez les tarifs les moins chers",
+      "download": "Confirmation instantanée",
+      "price": "Meilleure garantie de prix",
+      "support": "Support client 24/7"
+    }
+  }
+}
